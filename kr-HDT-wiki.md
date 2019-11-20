@@ -1,1 +1,0 @@
-[https://github.com/HearthSim/Hearthstone-Deck-Tracker.wiki.git](https://github.com/HearthSim/Hearthstone-Deck-Tracker.wiki.git)
